@@ -1,0 +1,18 @@
+# 🔸 Firebase cache (auto-generated)
+.firebase/
+
+# 🔸 Local scripts
+start-server.sh
+start-server.bat
+
+# 🔸 Config (local only)
+config.txt
+# computer_lab.txt
+
+# 🔸 IDE
+.vscode/
+.idea/
+
+# 🔸 Keep important Firebase files
+!firebase.json
+!.firebaserc
