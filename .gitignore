@@ -16,3 +16,6 @@ config.txt
 # 🔸 Keep important Firebase files
 !firebase.json
 !.firebaserc
+
+config.js
+firebase-login\config.js
